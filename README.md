@@ -5,4 +5,4 @@ IOL-Gegenrechner: IOLMaster-500/700-Ausdruck fotografieren, Werte mit den Fotoau
 
 Nur zum Gegenrechnen, kein Medizinprodukt. Maßgeblich bleibt der IOLMaster.
 
-App: https://rawidder.github.io/biometrie/
+App: https://rawidder.github.io/Biometrie/
